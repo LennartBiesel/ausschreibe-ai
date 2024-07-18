@@ -1,0 +1,576 @@
+2015-01-04 10:37:33+0100 [-] Log opened.
+2015-01-04 10:37:49+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_connect_send_connect1 <--
+2015-01-04 10:37:49+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:49+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb658008c>> to []
+2015-01-04 10:37:49+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64f652c>> to []
+2015-01-04 10:37:49+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:49+0100 [-] connection made: <websocketbridge.protocol.VncTcp object at 0xb658008c> 192.168.1.1  True
+2015-01-04 10:37:49+0100 [-] append to buffer 
+2015-01-04 10:37:49+0100 [-] connection made: <websocketbridge.protocol.VncNovnc object at 0xb64f652c> 127.0.0.0 RFB1234567890 True
+2015-01-04 10:37:49+0100 [-] lose connection <websocketbridge.protocol.VncTcp object at 0xb658008c>
+2015-01-04 10:37:49+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64f632c>
+2015-01-04 10:37:49+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:49+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:49+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64f652c>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64f652c>>]
+2015-01-04 10:37:49+0100 [-] no targets lose connection
+2015-01-04 10:37:49+0100 [-] only remove <websocketbridge.protocol.VncTcp object at 0xb658008c>
+2015-01-04 10:37:49+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64f632c>
+2015-01-04 10:37:49+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:49+0100 [-] connection ended: 
+2015-01-04 10:37:49+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64f632c> {<websocketbridge.protocol.VncNovnc object at 0xb64f652c>: <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb658008c>>}
+2015-01-04 10:37:49+0100 [-] del Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb658008c>> from [<bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb658008c>>]
+2015-01-04 10:37:49+0100 [-] no targets lose connection
+2015-01-04 10:37:49+0100 [-] lose connection <websocketbridge.protocol.VncNovnc object at 0xb64f652c>
+2015-01-04 10:37:49+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64f656c>
+2015-01-04 10:37:49+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {None: []}
+2015-01-04 10:37:49+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:49+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64f656c> {<websocketbridge.protocol.VncTcp object at 0xb658008c>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64f652c>>}
+2015-01-04 10:37:49+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64f652c>> from []
+2015-01-04 10:37:49+0100 [-] no targets lose connection
+2015-01-04 10:37:49+0100 [-] only remove <websocketbridge.protocol.VncTcp object at 0xb658008c>
+2015-01-04 10:37:49+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64f632c>
+2015-01-04 10:37:49+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:49+0100 [-] connection ended: 
+2015-01-04 10:37:49+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64f632c> {}
+2015-01-04 10:37:49+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64f656c> {}
+2015-01-04 10:37:49+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64f632c> {}
+2015-01-04 10:37:49+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64f632c> {}
+2015-01-04 10:37:49+0100 [-] only remove <websocketbridge.protocol.VncNovnc object at 0xb64f652c>
+2015-01-04 10:37:49+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64f656c>
+2015-01-04 10:37:49+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {None: []}
+2015-01-04 10:37:49+0100 [-] connection ended: 
+2015-01-04 10:37:49+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64f656c> {}
+2015-01-04 10:37:49+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:49+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_connect_send_connect2 <--
+2015-01-04 10:37:49+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:49+0100 [-] able to parse msg: CMD_S_CONNECTION_INITIATE_RESP errors 0
+2015-01-04 10:37:49+0100 [-] able to parse msg: CMD_C_CONNECTION_PARAM errors 0
+2015-01-04 10:37:49+0100 [-] send: CMD_C_CONNECTION_PARAM_RESP
+2015-01-04 10:37:49+0100 [-] send:  CMD_S_CONNECTION_APPROVE
+2015-01-04 10:37:49+0100 [-] able to parse msg: CMD_S_CONNECTION_APPROVE_RESP errors 0
+2015-01-04 10:37:49+0100 [-] reset timeout 10
+2015-01-04 10:37:49+0100 [-] send:  CMD_X_NOOP
+2015-01-04 10:37:49+0100 [-] reset timeout 10
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_X_NOOP_RESP errors 0
+2015-01-04 10:37:50+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb64a9dac>> to []
+2015-01-04 10:37:50+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64b36ec>> to []
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:50+0100 [-] connection made: <websocketbridge.protocol.VncNovnc object at 0xb64b36ec> 127.0.0.0  True
+2015-01-04 10:37:50+0100 [-] append to buffer 
+2015-01-04 10:37:50+0100 [-] connection made: <websocketbridge.protocol.VncTcp object at 0xb64a9dac> 192.168.1.1 RFB1234567890 True
+2015-01-04 10:37:50+0100 [-] lose connection <websocketbridge.protocol.VncNovnc object at 0xb64b36ec>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64b362c>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': []}
+2015-01-04 10:37:50+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb64a9dac>> from [<bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb64a9dac>>]
+2015-01-04 10:37:50+0100 [-] no targets lose connection
+2015-01-04 10:37:50+0100 [-] only remove <websocketbridge.protocol.VncNovnc object at 0xb64b36ec>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64b362c>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': []}
+2015-01-04 10:37:50+0100 [-] connection ended: 
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64b362c> {<websocketbridge.protocol.VncTcp object at 0xb64a9dac>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64b36ec>>}
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64b36ec>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64b36ec>>]
+2015-01-04 10:37:50+0100 [-] no targets lose connection
+2015-01-04 10:37:50+0100 [-] lose connection <websocketbridge.protocol.VncTcp object at 0xb64a9dac>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64b38cc>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:50+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64b38cc> {<websocketbridge.protocol.VncNovnc object at 0xb64b36ec>: <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb64a9dac>>}
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb64a9dac>> from []
+2015-01-04 10:37:50+0100 [-] no targets lose connection
+2015-01-04 10:37:50+0100 [-] only remove <websocketbridge.protocol.VncNovnc object at 0xb64b36ec>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64b362c>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': []}
+2015-01-04 10:37:50+0100 [-] connection ended: 
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64b362c> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64b38cc> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64b362c> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64b362c> {}
+2015-01-04 10:37:50+0100 [-] only remove <websocketbridge.protocol.VncTcp object at 0xb64a9dac>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64b38cc>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:50+0100 [-] connection ended: 
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64b38cc> {}
+2015-01-04 10:37:50+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:50+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_connection_lost <--
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:50+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb6495d0c>> to []
+2015-01-04 10:37:50+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64c050c>> to []
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:50+0100 [-] connection made: <websocketbridge.protocol.VncTcp object at 0xb6495d0c> 192.168.1.1  True
+2015-01-04 10:37:50+0100 [-] connection made: <websocketbridge.protocol.VncNovnc object at 0xb64c050c> 127.0.0.0  True
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64c048c>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:50+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64c050c>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64c050c>>]
+2015-01-04 10:37:50+0100 [-] no targets lose connection
+2015-01-04 10:37:50+0100 [-] only remove <websocketbridge.protocol.VncTcp object at 0xb6495d0c>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64c048c>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:50+0100 [-] connection ended: 
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64c048c> {<websocketbridge.protocol.VncNovnc object at 0xb64c050c>: <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb6495d0c>>}
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb6495d0c>> from [<bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb6495d0c>>]
+2015-01-04 10:37:50+0100 [-] no targets lose connection
+2015-01-04 10:37:50+0100 [-] lose connection <websocketbridge.protocol.VncNovnc object at 0xb64c050c>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64c05cc>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {None: []}
+2015-01-04 10:37:50+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64c05cc> {<websocketbridge.protocol.VncTcp object at 0xb6495d0c>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64c050c>>}
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64c050c>> from []
+2015-01-04 10:37:50+0100 [-] no targets lose connection
+2015-01-04 10:37:50+0100 [-] only remove <websocketbridge.protocol.VncTcp object at 0xb6495d0c>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64c048c>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:50+0100 [-] connection ended: 
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64c048c> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64c05cc> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64c048c> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb64c048c> {}
+2015-01-04 10:37:50+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:50+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_decline_connection <--
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:50+0100 [-] ip (123.0.0.0) nicht in Freigabeliste,
+	                attach a callback to close the connection
+2015-01-04 10:37:50+0100 [-] lose connection <websocketbridge.protocol.WebsocketBridgeProto object at 0xb6454eac>
+2015-01-04 10:37:50+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:50+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:50+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_delay_send <--
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_S_CONNECTION_INITIATE_RESP errors 0
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_C_CONNECTION_PARAM errors 0
+2015-01-04 10:37:50+0100 [-] send: CMD_C_CONNECTION_PARAM_RESP
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_CONNECTION_APPROVE
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_S_CONNECTION_APPROVE_RESP errors 0
+2015-01-04 10:37:50+0100 [-] reset timeout 10
+2015-01-04 10:37:50+0100 [-] send:  CMD_X_NOOP
+2015-01-04 10:37:50+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb646b9ac>> to []
+2015-01-04 10:37:50+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64763ac>> to []
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:50+0100 [-] delay send till resp has arrived
+2015-01-04 10:37:50+0100 [-] reset timeout 10
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_X_NOOP_RESP errors 0
+2015-01-04 10:37:50+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:50+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_fbu <--
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_S_CONNECTION_INITIATE_RESP errors 0
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_C_CONNECTION_PARAM errors 0
+2015-01-04 10:37:50+0100 [-] send: CMD_C_CONNECTION_PARAM_RESP
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_CONNECTION_APPROVE
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_S_CONNECTION_APPROVE_RESP errors 0
+2015-01-04 10:37:50+0100 [-] reset timeout 10
+2015-01-04 10:37:50+0100 [-] send:  CMD_X_NOOP
+2015-01-04 10:37:50+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb647fccc>> to []
+2015-01-04 10:37:50+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb641302c>> to []
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:50+0100 [-] delay send till resp has arrived
+2015-01-04 10:37:50+0100 [-] connection made: <websocketbridge.protocol.VncTcp object at 0xb647fccc> 192.168.1.1  True
+2015-01-04 10:37:50+0100 [-] connection made: <websocketbridge.protocol.VncNovnc object at 0xb641302c> 127.0.0.0  True
+2015-01-04 10:37:50+0100 [-] add Target <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac>> to []
+2015-01-04 10:37:50+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb647fccc>> to [<bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac>>]
+2015-01-04 10:37:50+0100 [-] append to buffer 
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:50+0100 [-] delay send till resp has arrived
+2015-01-04 10:37:50+0100 [-] connection made: <websocketbridge.protocol.VncNovnc object at 0xb64131ac> 127.0.0.1 RFB 003.008
+	 True
+2015-01-04 10:37:50+0100 [-] add Target <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac>> to [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb641302c>>]
+2015-01-04 10:37:50+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64131ac>> to [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb641302c>>, <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac>>]
+2015-01-04 10:37:50+0100 [-] del Target <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb641302c>>, <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac>>, <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64131ac>>]
+2015-01-04 10:37:50+0100 [-] del Target <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac>> from [<bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac>>, <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb647fccc>>]
+2015-01-04 10:37:50+0100 [-] lose connection <websocketbridge.protocol.VncTcp object at 0xb647fccc>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb641328c>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb640bfcc>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:50+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb641302c>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb641302c>>, <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64131ac>>]
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb640bfcc> {<websocketbridge.protocol.VncNovnc object at 0xb641302c>: <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb647fccc>>}
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb647fccc>> from [<bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb647fccc>>]
+2015-01-04 10:37:50+0100 [-] no targets lose connection
+2015-01-04 10:37:50+0100 [-] lose connection <websocketbridge.protocol.VncNovnc object at 0xb641302c>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb641306c>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': [<websocketbridge.protocol.VncNovnc object at 0xb64131ac>]}
+2015-01-04 10:37:50+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb641306c> {<websocketbridge.protocol.VncTcp object at 0xb647fccc>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb641302c>>}
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb641302c>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64131ac>>]
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb641306c> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb640bfcc> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb641328c> {<websocketbridge.protocol.VncNovnc object at 0xb64131ac>: <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb647fccc>>}
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb647fccc>> from [<bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb647fccc>>]
+2015-01-04 10:37:50+0100 [-] no targets lose connection
+2015-01-04 10:37:50+0100 [-] lose connection <websocketbridge.protocol.VncNovnc object at 0xb64131ac>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': []}
+2015-01-04 10:37:50+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac> {<websocketbridge.protocol.VncNovnc object at 0xb64131ac>: <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac>>, <websocketbridge.protocol.VncTcp object at 0xb647fccc>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64131ac>>}
+2015-01-04 10:37:50+0100 [-] del Target <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac>> from []
+2015-01-04 10:37:50+0100 [-] no targets lose connection
+2015-01-04 10:37:50+0100 [-] only remove <websocketbridge.protocol.VncNovnc object at 0xb64131ac>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': []}
+2015-01-04 10:37:50+0100 [-] connection ended: 
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac> {<websocketbridge.protocol.VncTcp object at 0xb647fccc>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64131ac>>}
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64131ac>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb64131ac>>]
+2015-01-04 10:37:50+0100 [-] no targets lose connection
+2015-01-04 10:37:50+0100 [-] only remove <websocketbridge.protocol.VncTcp object at 0xb647fccc>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb641328c>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb640bfcc>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:50+0100 [-] connection ended: 
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb640bfcc> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb641328c> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb641328c> {}
+2015-01-04 10:37:50+0100 [-] only remove <websocketbridge.protocol.VncNovnc object at 0xb641302c>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb641306c>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': []}
+2015-01-04 10:37:50+0100 [-] connection ended: 
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb641306c> {}
+2015-01-04 10:37:50+0100 [-] only remove <websocketbridge.protocol.VncNovnc object at 0xb64131ac>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': []}
+2015-01-04 10:37:50+0100 [-] connection ended: 
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb64132ac> {}
+2015-01-04 10:37:50+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:50+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_init <--
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_S_CONNECTION_INITIATE_RESP errors 0
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_C_CONNECTION_PARAM errors 0
+2015-01-04 10:37:50+0100 [-] send: CMD_C_CONNECTION_PARAM_RESP
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_CONNECTION_APPROVE
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_S_CONNECTION_APPROVE_RESP errors 0
+2015-01-04 10:37:50+0100 [-] reset timeout 10
+2015-01-04 10:37:50+0100 [-] send:  CMD_X_NOOP
+2015-01-04 10:37:50+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:50+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_lose_connection <--
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:50+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb640bc6c>> to []
+2015-01-04 10:37:50+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6441a4c>> to []
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:50+0100 [-] connection made: <websocketbridge.protocol.VncTcp object at 0xb640bc6c> 192.168.1.1  True
+2015-01-04 10:37:50+0100 [-] connection made: <websocketbridge.protocol.VncNovnc object at 0xb6441a4c> 127.0.0.0  True
+2015-01-04 10:37:50+0100 [-] lose connection <websocketbridge.protocol.VncTcp object at 0xb640bc6c>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb644198c>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:50+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6441a4c>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6441a4c>>]
+2015-01-04 10:37:50+0100 [-] no targets lose connection
+2015-01-04 10:37:50+0100 [-] only remove <websocketbridge.protocol.VncTcp object at 0xb640bc6c>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb644198c>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:50+0100 [-] connection ended: 
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb644198c> {<websocketbridge.protocol.VncNovnc object at 0xb6441a4c>: <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb640bc6c>>}
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb640bc6c>> from [<bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb640bc6c>>]
+2015-01-04 10:37:50+0100 [-] no targets lose connection
+2015-01-04 10:37:50+0100 [-] lose connection <websocketbridge.protocol.VncNovnc object at 0xb6441a4c>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb6441aac>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {None: []}
+2015-01-04 10:37:50+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb6441aac> {<websocketbridge.protocol.VncTcp object at 0xb640bc6c>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6441a4c>>}
+2015-01-04 10:37:50+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6441a4c>> from []
+2015-01-04 10:37:50+0100 [-] no targets lose connection
+2015-01-04 10:37:50+0100 [-] only remove <websocketbridge.protocol.VncTcp object at 0xb640bc6c>
+2015-01-04 10:37:50+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb644198c>
+2015-01-04 10:37:50+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:50+0100 [-] connection ended: 
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb644198c> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb6441aac> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb644198c> {}
+2015-01-04 10:37:50+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb644198c> {}
+2015-01-04 10:37:50+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:50+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_lost_connection_early <--
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_S_CONNECTION_INITIATE_RESP errors 0
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_C_CONNECTION_PARAM errors 0
+2015-01-04 10:37:50+0100 [-] send: CMD_C_CONNECTION_PARAM_RESP
+2015-01-04 10:37:50+0100 [-] send:  CMD_S_CONNECTION_APPROVE
+2015-01-04 10:37:50+0100 [-] able to parse msg: CMD_S_CONNECTION_APPROVE_RESP errors 0
+2015-01-04 10:37:50+0100 [-] reset timeout 10
+2015-01-04 10:37:50+0100 [-] send:  CMD_X_NOOP
+2015-01-04 10:37:50+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:51+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_lost_connection_late <--
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_S_CONNECTION_INITIATE_RESP errors 0
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_C_CONNECTION_PARAM errors 0
+2015-01-04 10:37:51+0100 [-] send: CMD_C_CONNECTION_PARAM_RESP
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_CONNECTION_APPROVE
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_S_CONNECTION_APPROVE_RESP errors 0
+2015-01-04 10:37:51+0100 [-] reset timeout 10
+2015-01-04 10:37:51+0100 [-] send:  CMD_X_NOOP
+2015-01-04 10:37:51+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:51+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_multiplexed_tcp_lose <--
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_S_CONNECTION_INITIATE_RESP errors 0
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_C_CONNECTION_PARAM errors 0
+2015-01-04 10:37:51+0100 [-] send: CMD_C_CONNECTION_PARAM_RESP
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_CONNECTION_APPROVE
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_S_CONNECTION_APPROVE_RESP errors 0
+2015-01-04 10:37:51+0100 [-] reset timeout 10
+2015-01-04 10:37:51+0100 [-] send:  CMD_X_NOOP
+2015-01-04 10:37:51+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63985cc>> to []
+2015-01-04 10:37:51+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6398ecc>> to []
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:51+0100 [-] delay send till resp has arrived
+2015-01-04 10:37:51+0100 [-] connection made: <websocketbridge.protocol.VncTcp object at 0xb63985cc> 192.168.1.1  True
+2015-01-04 10:37:51+0100 [-] connection made: <websocketbridge.protocol.VncNovnc object at 0xb6398ecc> 127.0.0.0  True
+2015-01-04 10:37:51+0100 [-] add Target <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c>> to []
+2015-01-04 10:37:51+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63985cc>> to [<bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c>>]
+2015-01-04 10:37:51+0100 [-] append to buffer 
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:51+0100 [-] delay send till resp has arrived
+2015-01-04 10:37:51+0100 [-] connection made: <websocketbridge.protocol.VncNovnc object at 0xb63a202c> 127.0.0.1 RFB 003.008
+	 True
+2015-01-04 10:37:51+0100 [-] add Target <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c>> to [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6398ecc>>]
+2015-01-04 10:37:51+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63a202c>> to [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6398ecc>>, <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c>>]
+2015-01-04 10:37:51+0100 [-] del Target <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6398ecc>>, <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c>>, <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63a202c>>]
+2015-01-04 10:37:51+0100 [-] del Target <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c>> from [<bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c>>, <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63985cc>>]
+2015-01-04 10:37:51+0100 [-] lose connection <websocketbridge.protocol.VncTcp object at 0xb63985cc>
+2015-01-04 10:37:51+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb63a210c>
+2015-01-04 10:37:51+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb6398e8c>
+2015-01-04 10:37:51+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:51+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:51+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6398ecc>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6398ecc>>, <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63a202c>>]
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb6398e8c> {<websocketbridge.protocol.VncNovnc object at 0xb6398ecc>: <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63985cc>>}
+2015-01-04 10:37:51+0100 [-] del Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63985cc>> from [<bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63985cc>>]
+2015-01-04 10:37:51+0100 [-] no targets lose connection
+2015-01-04 10:37:51+0100 [-] lose connection <websocketbridge.protocol.VncNovnc object at 0xb6398ecc>
+2015-01-04 10:37:51+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb6398f0c>
+2015-01-04 10:37:51+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': [<websocketbridge.protocol.VncNovnc object at 0xb63a202c>]}
+2015-01-04 10:37:51+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb6398f0c> {<websocketbridge.protocol.VncTcp object at 0xb63985cc>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6398ecc>>}
+2015-01-04 10:37:51+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6398ecc>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63a202c>>]
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb6398f0c> {}
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb6398e8c> {}
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb63a210c> {<websocketbridge.protocol.VncNovnc object at 0xb63a202c>: <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63985cc>>}
+2015-01-04 10:37:51+0100 [-] del Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63985cc>> from [<bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63985cc>>]
+2015-01-04 10:37:51+0100 [-] no targets lose connection
+2015-01-04 10:37:51+0100 [-] lose connection <websocketbridge.protocol.VncNovnc object at 0xb63a202c>
+2015-01-04 10:37:51+0100 [-] adapter connection lost <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c>
+2015-01-04 10:37:51+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': []}
+2015-01-04 10:37:51+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c> {<websocketbridge.protocol.VncNovnc object at 0xb63a202c>: <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c>>, <websocketbridge.protocol.VncTcp object at 0xb63985cc>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63a202c>>}
+2015-01-04 10:37:51+0100 [-] del Target <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c>> from []
+2015-01-04 10:37:51+0100 [-] no targets lose connection
+2015-01-04 10:37:51+0100 [-] only remove <websocketbridge.protocol.VncNovnc object at 0xb63a202c>
+2015-01-04 10:37:51+0100 [-] adapter connection lost <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c>
+2015-01-04 10:37:51+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': []}
+2015-01-04 10:37:51+0100 [-] connection ended: 
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c> {<websocketbridge.protocol.VncTcp object at 0xb63985cc>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63a202c>>}
+2015-01-04 10:37:51+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63a202c>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63a202c>>]
+2015-01-04 10:37:51+0100 [-] no targets lose connection
+2015-01-04 10:37:51+0100 [-] only remove <websocketbridge.protocol.VncTcp object at 0xb63985cc>
+2015-01-04 10:37:51+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb63a210c>
+2015-01-04 10:37:51+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb6398e8c>
+2015-01-04 10:37:51+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:51+0100 [-] connection ended: 
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb6398e8c> {}
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb63a210c> {}
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c> {}
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63a212c> {}
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb63a210c> {}
+2015-01-04 10:37:51+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:51+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_multiplexed_vnc_lose1 <--
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_S_CONNECTION_INITIATE_RESP errors 0
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_C_CONNECTION_PARAM errors 0
+2015-01-04 10:37:51+0100 [-] send: CMD_C_CONNECTION_PARAM_RESP
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_CONNECTION_APPROVE
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_S_CONNECTION_APPROVE_RESP errors 0
+2015-01-04 10:37:51+0100 [-] reset timeout 10
+2015-01-04 10:37:51+0100 [-] send:  CMD_X_NOOP
+2015-01-04 10:37:51+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63c240c>> to []
+2015-01-04 10:37:51+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63c2cec>> to []
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:51+0100 [-] delay send till resp has arrived
+2015-01-04 10:37:51+0100 [-] connection made: <websocketbridge.protocol.VncTcp object at 0xb63c240c> 192.168.1.1  True
+2015-01-04 10:37:51+0100 [-] connection made: <websocketbridge.protocol.VncNovnc object at 0xb63c2cec> 127.0.0.0  True
+2015-01-04 10:37:51+0100 [-] add Target <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63c2fcc>> to []
+2015-01-04 10:37:51+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63c240c>> to [<bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63c2fcc>>]
+2015-01-04 10:37:51+0100 [-] append to buffer 
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:51+0100 [-] delay send till resp has arrived
+2015-01-04 10:37:51+0100 [-] connection made: <websocketbridge.protocol.VncNovnc object at 0xb63c2f6c> 127.0.0.1 RFB 003.008
+	 True
+2015-01-04 10:37:51+0100 [-] add Target <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63c2fcc>> to [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63c2cec>>]
+2015-01-04 10:37:51+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63c2f6c>> to [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63c2cec>>, <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63c2fcc>>]
+2015-01-04 10:37:51+0100 [-] del Target <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63c2fcc>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63c2cec>>, <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63c2fcc>>, <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63c2f6c>>]
+2015-01-04 10:37:51+0100 [-] del Target <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63c2fcc>> from [<bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb63c2fcc>>, <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63c240c>>]
+2015-01-04 10:37:51+0100 [-] lose connection <websocketbridge.protocol.VncNovnc object at 0xb63c2cec>
+2015-01-04 10:37:51+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb63c2d4c>
+2015-01-04 10:37:51+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': [<websocketbridge.protocol.VncNovnc object at 0xb63c2f6c>]}
+2015-01-04 10:37:51+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:51+0100 [-] del Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63c240c>> from [<bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb63c240c>>]
+2015-01-04 10:37:51+0100 [-] no targets lose connection
+2015-01-04 10:37:51+0100 [-] only remove <websocketbridge.protocol.VncNovnc object at 0xb63c2cec>
+2015-01-04 10:37:51+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb63c2d4c>
+2015-01-04 10:37:51+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': [<websocketbridge.protocol.VncNovnc object at 0xb63c2f6c>]}
+2015-01-04 10:37:51+0100 [-] connection ended: 
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb63c2d4c> {<websocketbridge.protocol.VncTcp object at 0xb63c240c>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63c2cec>>}
+2015-01-04 10:37:51+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63c2cec>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63c2cec>>, <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb63c2f6c>>]
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb63c2d4c> {}
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb63c2d4c> {}
+2015-01-04 10:37:51+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:51+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_multiplexed_vnc_lose2 <--
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_S_CONNECTION_INITIATE_RESP errors 0
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_C_CONNECTION_PARAM errors 0
+2015-01-04 10:37:51+0100 [-] send: CMD_C_CONNECTION_PARAM_RESP
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_CONNECTION_APPROVE
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_S_CONNECTION_APPROVE_RESP errors 0
+2015-01-04 10:37:51+0100 [-] reset timeout 10
+2015-01-04 10:37:51+0100 [-] send:  CMD_X_NOOP
+2015-01-04 10:37:51+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb635ba6c>> to []
+2015-01-04 10:37:51+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6366bec>> to []
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:51+0100 [-] delay send till resp has arrived
+2015-01-04 10:37:51+0100 [-] connection made: <websocketbridge.protocol.VncTcp object at 0xb635ba6c> 192.168.1.1  True
+2015-01-04 10:37:51+0100 [-] connection made: <websocketbridge.protocol.VncNovnc object at 0xb6366bec> 127.0.0.0  True
+2015-01-04 10:37:51+0100 [-] add Target <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c>> to []
+2015-01-04 10:37:51+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb635ba6c>> to [<bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c>>]
+2015-01-04 10:37:51+0100 [-] append to buffer 
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:51+0100 [-] delay send till resp has arrived
+2015-01-04 10:37:51+0100 [-] connection made: <websocketbridge.protocol.VncNovnc object at 0xb6366dcc> 127.0.0.1 RFB 003.008
+	 True
+2015-01-04 10:37:51+0100 [-] add Target <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c>> to [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6366bec>>]
+2015-01-04 10:37:51+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6366dcc>> to [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6366bec>>, <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c>>]
+2015-01-04 10:37:51+0100 [-] del Target <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6366bec>>, <bound method MultiplexedAdapter.waitforFbu of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c>>, <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6366dcc>>]
+2015-01-04 10:37:51+0100 [-] del Target <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c>> from [<bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c>>, <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb635ba6c>>]
+2015-01-04 10:37:51+0100 [-] lose connection <websocketbridge.protocol.VncNovnc object at 0xb6366dcc>
+2015-01-04 10:37:51+0100 [-] adapter connection lost <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c>
+2015-01-04 10:37:51+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': [<websocketbridge.protocol.VncNovnc object at 0xb6366bec>]}
+2015-01-04 10:37:51+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:51+0100 [-] del Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb635ba6c>> from [<bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb635ba6c>>]
+2015-01-04 10:37:51+0100 [-] no targets lose connection
+2015-01-04 10:37:51+0100 [-] only remove <websocketbridge.protocol.VncNovnc object at 0xb6366dcc>
+2015-01-04 10:37:51+0100 [-] adapter connection lost <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c>
+2015-01-04 10:37:51+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': [<websocketbridge.protocol.VncNovnc object at 0xb6366bec>]}
+2015-01-04 10:37:51+0100 [-] connection ended: 
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c> {<websocketbridge.protocol.VncNovnc object at 0xb6366dcc>: <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c>>, <websocketbridge.protocol.VncTcp object at 0xb635ba6c>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6366dcc>>}
+2015-01-04 10:37:51+0100 [-] del Target <bound method MultiplexedAdapter.dataReceived of <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c>> from []
+2015-01-04 10:37:51+0100 [-] no targets lose connection
+2015-01-04 10:37:51+0100 [-] only remove <websocketbridge.protocol.VncNovnc object at 0xb6366dcc>
+2015-01-04 10:37:51+0100 [-] adapter connection lost <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c>
+2015-01-04 10:37:51+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': [<websocketbridge.protocol.VncNovnc object at 0xb6366bec>]}
+2015-01-04 10:37:51+0100 [-] connection ended: 
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c> {<websocketbridge.protocol.VncTcp object at 0xb635ba6c>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6366dcc>>}
+2015-01-04 10:37:51+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6366dcc>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6366bec>>, <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb6366dcc>>]
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c> {}
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c> {}
+2015-01-04 10:37:51+0100 [-] unregister all producers <websocketbridge.protocol.MultiplexedAdapter instance at 0xb6366e2c> {}
+2015-01-04 10:37:51+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:51+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_recv_noop <--
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_S_CONNECTION_INITIATE_RESP errors 0
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_C_CONNECTION_PARAM errors 0
+2015-01-04 10:37:51+0100 [-] send: CMD_C_CONNECTION_PARAM_RESP
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_CONNECTION_APPROVE
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_S_CONNECTION_APPROVE_RESP errors 0
+2015-01-04 10:37:51+0100 [-] reset timeout 10
+2015-01-04 10:37:51+0100 [-] send:  CMD_X_NOOP
+2015-01-04 10:37:51+0100 [-] reset timeout 10
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_X_NOOP_RESP errors 0
+2015-01-04 10:37:51+0100 [-] reset timeout 10
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_X_NOOP errors 0
+2015-01-04 10:37:51+0100 [-] send: CMD_X_NOOP_RESP
+2015-01-04 10:37:51+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:51+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_send <--
+2015-01-04 10:37:51+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_S_CONNECTION_INITIATE_RESP errors 0
+2015-01-04 10:37:51+0100 [-] able to parse msg: CMD_C_CONNECTION_PARAM errors 0
+2015-01-04 10:37:52+0100 [-] send: CMD_C_CONNECTION_PARAM_RESP
+2015-01-04 10:37:52+0100 [-] send:  CMD_S_CONNECTION_APPROVE
+2015-01-04 10:37:52+0100 [-] able to parse msg: CMD_S_CONNECTION_APPROVE_RESP errors 0
+2015-01-04 10:37:52+0100 [-] reset timeout 10
+2015-01-04 10:37:52+0100 [-] send:  CMD_X_NOOP
+2015-01-04 10:37:52+0100 [-] add Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb6329a2c>> to []
+2015-01-04 10:37:52+0100 [-] add Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb633b2cc>> to []
+2015-01-04 10:37:52+0100 [-] send:  CMD_S_INITIATE_VNC_CONNECTION
+2015-01-04 10:37:52+0100 [-] delay send till resp has arrived
+2015-01-04 10:37:52+0100 [-] connection made: <websocketbridge.protocol.VncTcp object at 0xb6329a2c> 192.168.1.1  True
+2015-01-04 10:37:52+0100 [-] connection made: <websocketbridge.protocol.VncNovnc object at 0xb633b2cc> 127.0.0.0  True
+2015-01-04 10:37:52+0100 [-] lose connection <websocketbridge.protocol.VncTcp object at 0xb6329a2c>
+2015-01-04 10:37:52+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb633b28c>
+2015-01-04 10:37:52+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:52+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:52+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb633b2cc>> from [<bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb633b2cc>>]
+2015-01-04 10:37:52+0100 [-] no targets lose connection
+2015-01-04 10:37:52+0100 [-] only remove <websocketbridge.protocol.VncTcp object at 0xb6329a2c>
+2015-01-04 10:37:52+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb633b28c>
+2015-01-04 10:37:52+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:52+0100 [-] connection ended: 
+2015-01-04 10:37:52+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb633b28c> {<websocketbridge.protocol.VncNovnc object at 0xb633b2cc>: <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb6329a2c>>}
+2015-01-04 10:37:52+0100 [-] del Target <bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb6329a2c>> from [<bound method VncTcp.write of <websocketbridge.protocol.VncTcp object at 0xb6329a2c>>]
+2015-01-04 10:37:52+0100 [-] no targets lose connection
+2015-01-04 10:37:52+0100 [-] lose connection <websocketbridge.protocol.VncNovnc object at 0xb633b2cc>
+2015-01-04 10:37:52+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb633b30c>
+2015-01-04 10:37:52+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncNovnc'> {'0012300000000000': []}
+2015-01-04 10:37:52+0100 [-] connection ended: [Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	]
+2015-01-04 10:37:52+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb633b30c> {<websocketbridge.protocol.VncTcp object at 0xb6329a2c>: <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb633b2cc>>}
+2015-01-04 10:37:52+0100 [-] del Target <bound method VncNovnc.write of <websocketbridge.protocol.VncNovnc object at 0xb633b2cc>> from []
+2015-01-04 10:37:52+0100 [-] no targets lose connection
+2015-01-04 10:37:52+0100 [-] only remove <websocketbridge.protocol.VncTcp object at 0xb6329a2c>
+2015-01-04 10:37:52+0100 [-] adapter connection lost <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb633b28c>
+2015-01-04 10:37:52+0100 [-] deleted from dict <class 'websocketbridge.protocol.VncTcp'> {}
+2015-01-04 10:37:52+0100 [-] connection ended: 
+2015-01-04 10:37:52+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb633b28c> {}
+2015-01-04 10:37:52+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb633b30c> {}
+2015-01-04 10:37:52+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb633b28c> {}
+2015-01-04 10:37:52+0100 [-] unregister all producers <websocketbridge.protocol.ProtocolToMultiConsumerAdapter instance at 0xb633b28c> {}
+2015-01-04 10:37:52+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:52+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_send_noop <--
+2015-01-04 10:37:52+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:52+0100 [-] able to parse msg: CMD_S_CONNECTION_INITIATE_RESP errors 0
+2015-01-04 10:37:52+0100 [-] able to parse msg: CMD_C_CONNECTION_PARAM errors 0
+2015-01-04 10:37:52+0100 [-] send: CMD_C_CONNECTION_PARAM_RESP
+2015-01-04 10:37:52+0100 [-] send:  CMD_S_CONNECTION_APPROVE
+2015-01-04 10:37:52+0100 [-] able to parse msg: CMD_S_CONNECTION_APPROVE_RESP errors 0
+2015-01-04 10:37:52+0100 [-] reset timeout 10
+2015-01-04 10:37:52+0100 [-] send:  CMD_X_NOOP
+2015-01-04 10:37:52+0100 [-] reset timeout 10
+2015-01-04 10:37:52+0100 [-] able to parse msg: CMD_X_NOOP_RESP errors 0
+2015-01-04 10:37:52+0100 [-] send:  CMD_X_NOOP
+2015-01-04 10:37:52+0100 [-] connection lost([Failure instance: Traceback (failure with no frames): <class 'twisted.internet.error.ConnectionDone'>: Connection was closed cleanly: Bye..
+	])
+2015-01-04 10:37:52+0100 [-] --> CMD.cmd_client.test.test_cmd_client.CommandsTestCase.test_timeout <--
+2015-01-04 10:37:52+0100 [-] send:  CMD_S_CONNECTION_INITIATE
+2015-01-04 10:37:52+0100 [-] able to parse msg: CMD_S_CONNECTION_INITIATE_RESP errors 0
+2015-01-04 10:37:52+0100 [-] able to parse msg: CMD_C_CONNECTION_PARAM errors 0
+2015-01-04 10:37:52+0100 [-] send: CMD_C_CONNECTION_PARAM_RESP
+2015-01-04 10:37:52+0100 [-] send:  CMD_S_CONNECTION_APPROVE
+2015-01-04 10:37:52+0100 [-] able to parse msg: CMD_S_CONNECTION_APPROVE_RESP errors 0
+2015-01-04 10:37:52+0100 [-] reset timeout 10
+2015-01-04 10:37:52+0100 [-] send:  CMD_X_NOOP

@@ -1,0 +1,52 @@
+stages:
+  - deploy
+  - tests
+
+deploy_dev:
+  stage: deploy
+  script:
+  - fab deploy
+  only:
+   - dev
+  tags:
+   - solarvent-dev
+  environment:
+    name: dev
+    url: https://iqdev.gipp-it.de
+
+# deploy_dev:
+#   stage: tests
+#   script:
+#   - fab setup_tests
+#   - fab run_tests
+#   only:
+#    - dev
+#   tags:
+#    - solarvent-dev
+#   environment:
+#     name: dev
+#     url: https://iqdev.gipp-it.de
+
+deploy_testing:
+  stage: deploy
+  script:
+  - cd /srv/cmdserver-test; fab deploy:testing
+  only:
+   - testing
+  tags:
+   - solarvent-testing
+  environment:
+    name: testing
+    url: https://testing.iqtouch.de
+
+deploy_master:
+  stage: deploy
+  script:
+  - cd /srv/cmdserver; fab deploy:master
+  only:
+   - master
+  tags:
+   - solarvent-prod
+  environment:
+    name: production
+    url: https://my.iqtouch.de
