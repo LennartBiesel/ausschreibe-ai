@@ -1,0 +1,16 @@
+[Unit]
+Description=PHP Bitrix tel sock
+After=mysqld.service memcached.service
+
+[Service]
+User=bitrix
+Group=bitrix
+Type=forking
+TimeoutSec=0
+ExecStart=/usr/bin/php /home/bitrix/www/telapi/sock.php -q -f
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
+Alias=bitrixtelsock.service

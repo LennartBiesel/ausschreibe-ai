@@ -1,0 +1,1564 @@
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5005
+                )
+
+        )
+
+    [ts] => 1661519342
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5006
+                )
+
+        )
+
+    [ts] => 1661533548
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5007
+                )
+
+        )
+
+    [ts] => 1661579628
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5008
+                )
+
+        )
+
+    [ts] => 1661848040
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5009
+                )
+
+        )
+
+    [ts] => 1661858530
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5010
+                )
+
+        )
+
+    [ts] => 1661940530
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5011
+                )
+
+        )
+
+    [ts] => 1662018772
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5012
+                )
+
+        )
+
+    [ts] => 1662020821
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5013
+                )
+
+        )
+
+    [ts] => 1662038903
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5014
+                )
+
+        )
+
+    [ts] => 1662049844
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5015
+                )
+
+        )
+
+    [ts] => 1662119994
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5016
+                )
+
+        )
+
+    [ts] => 1662200826
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5017
+                )
+
+        )
+
+    [ts] => 1662227256
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5018
+                )
+
+        )
+
+    [ts] => 1662372805
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5019
+                )
+
+        )
+
+    [ts] => 1662378353
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5020
+                )
+
+        )
+
+    [ts] => 1662379120
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5021
+                )
+
+        )
+
+    [ts] => 1662383358
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5022
+                )
+
+        )
+
+    [ts] => 1662398926
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5023
+                )
+
+        )
+
+    [ts] => 1662405342
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5024
+                )
+
+        )
+
+    [ts] => 1662447456
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5025
+                )
+
+        )
+
+    [ts] => 1662451753
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5026
+                )
+
+        )
+
+    [ts] => 1662454946
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5027
+                )
+
+        )
+
+    [ts] => 1662473664
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5028
+                )
+
+        )
+
+    [ts] => 1662626670
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5029
+                )
+
+        )
+
+    [ts] => 1662647410
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5030
+                )
+
+        )
+
+    [ts] => 1662650559
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5031
+                )
+
+        )
+
+    [ts] => 1662789973
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5032
+                )
+
+        )
+
+    [ts] => 1662829414
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5033
+                )
+
+        )
+
+    [ts] => 1662894759
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5034
+                )
+
+        )
+
+    [ts] => 1662969119
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5035
+                )
+
+        )
+
+    [ts] => 1662972295
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5036
+                )
+
+        )
+
+    [ts] => 1662974940
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5037
+                )
+
+        )
+
+    [ts] => 1662986086
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5038
+                )
+
+        )
+
+    [ts] => 1662989863
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5039
+                )
+
+        )
+
+    [ts] => 1663090499
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5040
+                )
+
+        )
+
+    [ts] => 1663229717
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5041
+                )
+
+        )
+
+    [ts] => 1663232284
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5042
+                )
+
+        )
+
+    [ts] => 1663235645
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5043
+                )
+
+        )
+
+    [ts] => 1663249896
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5044
+                )
+
+        )
+
+    [ts] => 1663312014
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5045
+                )
+
+        )
+
+    [ts] => 1663312100
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5046
+                )
+
+        )
+
+    [ts] => 1663312232
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5047
+                )
+
+        )
+
+    [ts] => 1663330931
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5048
+                )
+
+        )
+
+    [ts] => 1663333241
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5049
+                )
+
+        )
+
+    [ts] => 1663513891
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5050
+                )
+
+        )
+
+    [ts] => 1663574938
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5051
+                )
+
+        )
+
+    [ts] => 1663576857
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5052
+                )
+
+        )
+
+    [ts] => 1663683675
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5053
+                )
+
+        )
+
+    [ts] => 1663789231
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5054
+                )
+
+        )
+
+    [ts] => 1664285077
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5055
+                )
+
+        )
+
+    [ts] => 1664350585
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5056
+                )
+
+        )
+
+    [ts] => 1664374532
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5057
+                )
+
+        )
+
+    [ts] => 1664398889
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5058
+                )
+
+        )
+
+    [ts] => 1664448647
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5059
+                )
+
+        )
+
+    [ts] => 1664527582
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5063
+                )
+
+        )
+
+    [ts] => 1664865171
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5064
+                )
+
+        )
+
+    [ts] => 1665040824
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5065
+                )
+
+        )
+
+    [ts] => 1665137079
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5066
+                )
+
+        )
+
+    [ts] => 1665142626
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5067
+                )
+
+        )
+
+    [ts] => 1665423823
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5068
+                )
+
+        )
+
+    [ts] => 1665488221
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5069
+                )
+
+        )
+
+    [ts] => 1665561327
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5070
+                )
+
+        )
+
+    [ts] => 1665569008
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5071
+                )
+
+        )
+
+    [ts] => 1665570777
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5072
+                )
+
+        )
+
+    [ts] => 1665573571
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5073
+                )
+
+        )
+
+    [ts] => 1665695472
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5074
+                )
+
+        )
+
+    [ts] => 1665821790
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
+Array
+(
+    [event] => ONCRMCONTACTADD
+    [data] => Array
+        (
+            [FIELDS] => Array
+                (
+                    [ID] => 5075
+                )
+
+        )
+
+    [ts] => 1666016329
+    [auth] => Array
+        (
+            [domain] => bitrix.solarvent.com
+            [client_endpoint] => https://bitrix.solarvent.com/rest/
+            [server_endpoint] => https://oauth.bitrix.info/rest/
+            [member_id] => 081a6c4f7050cb2367cef713c7b96117
+            [application_token] => c19rzf5yxd1kxvdh1jrfn0a5xhqyx5ue
+        )
+
+)
