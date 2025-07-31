@@ -1,6 +1,6 @@
-# Contributing to Shadcn-Admin
+# Contributing to Ausschreib.ai
 
-Thank you for considering contributing to **shadcn-admin**! Every contribution is valuable, whether it's reporting bugs, suggesting improvements, adding features, or refining README.
+Thank you for considering contributing to **ausschreib.ai**! Every contribution is valuable, whether it's reporting bugs, suggesting improvements, adding features, or refining README.
 
 ## Table of Contents
 
@@ -96,6 +96,6 @@ pnpm lint && pnpm format && pnpm knip && pnpm build
 
 ---
 
-Thank you for helping make **shadcn-admin** better! 🚀
+Thank you for helping make **ausschreib.ai** better! 🚀
 
 If you have any questions, feel free to reach out via [Discussions](https://github.com/satnaing/shadcn-admin/discussions).
