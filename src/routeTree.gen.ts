@@ -30,6 +30,7 @@ import { Route as AuthenticatedSettingsIndexRouteImport } from './routes/_authen
 import { Route as AuthenticatedHelpCenterIndexRouteImport } from './routes/_authenticated/help-center/index'
 import { Route as AuthenticatedChatsIndexRouteImport } from './routes/_authenticated/chats/index'
 import { Route as AuthenticatedAusschreibungenIndexRouteImport } from './routes/_authenticated/ausschreibungen/index'
+import { Route as AuthenticatedAiSucheIndexRouteImport } from './routes/_authenticated/ai-suche/index'
 import { Route as ClerkauthSignUpRouteImport } from './routes/clerk/(auth)/sign-up'
 import { Route as ClerkauthSignInRouteImport } from './routes/clerk/(auth)/sign-in'
 import { Route as AuthenticatedSettingsNotificationsRouteImport } from './routes/_authenticated/settings/notifications'
@@ -143,6 +144,12 @@ const AuthenticatedAusschreibungenIndexRoute =
     path: '/ausschreibungen/',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
+const AuthenticatedAiSucheIndexRoute =
+  AuthenticatedAiSucheIndexRouteImport.update({
+    id: '/ai-suche/',
+    path: '/ai-suche/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
 const ClerkauthSignUpRoute = ClerkauthSignUpRouteImport.update({
   id: '/sign-up',
   path: '/sign-up',
@@ -199,6 +206,7 @@ export interface FileRoutesByFullPath {
   '/settings/notifications': typeof AuthenticatedSettingsNotificationsRoute
   '/clerk/sign-in': typeof ClerkauthSignInRoute
   '/clerk/sign-up': typeof ClerkauthSignUpRoute
+  '/ai-suche': typeof AuthenticatedAiSucheIndexRoute
   '/ausschreibungen': typeof AuthenticatedAusschreibungenIndexRoute
   '/chats': typeof AuthenticatedChatsIndexRoute
   '/help-center': typeof AuthenticatedHelpCenterIndexRoute
@@ -224,6 +232,7 @@ export interface FileRoutesByTo {
   '/settings/notifications': typeof AuthenticatedSettingsNotificationsRoute
   '/clerk/sign-in': typeof ClerkauthSignInRoute
   '/clerk/sign-up': typeof ClerkauthSignUpRoute
+  '/ai-suche': typeof AuthenticatedAiSucheIndexRoute
   '/ausschreibungen': typeof AuthenticatedAusschreibungenIndexRoute
   '/chats': typeof AuthenticatedChatsIndexRoute
   '/help-center': typeof AuthenticatedHelpCenterIndexRoute
@@ -254,6 +263,7 @@ export interface FileRoutesById {
   '/_authenticated/settings/notifications': typeof AuthenticatedSettingsNotificationsRoute
   '/clerk/(auth)/sign-in': typeof ClerkauthSignInRoute
   '/clerk/(auth)/sign-up': typeof ClerkauthSignUpRoute
+  '/_authenticated/ai-suche/': typeof AuthenticatedAiSucheIndexRoute
   '/_authenticated/ausschreibungen/': typeof AuthenticatedAusschreibungenIndexRoute
   '/_authenticated/chats/': typeof AuthenticatedChatsIndexRoute
   '/_authenticated/help-center/': typeof AuthenticatedHelpCenterIndexRoute
@@ -283,6 +293,7 @@ export interface FileRouteTypes {
     | '/settings/notifications'
     | '/clerk/sign-in'
     | '/clerk/sign-up'
+    | '/ai-suche'
     | '/ausschreibungen'
     | '/chats'
     | '/help-center'
@@ -308,6 +319,7 @@ export interface FileRouteTypes {
     | '/settings/notifications'
     | '/clerk/sign-in'
     | '/clerk/sign-up'
+    | '/ai-suche'
     | '/ausschreibungen'
     | '/chats'
     | '/help-center'
@@ -337,6 +349,7 @@ export interface FileRouteTypes {
     | '/_authenticated/settings/notifications'
     | '/clerk/(auth)/sign-in'
     | '/clerk/(auth)/sign-up'
+    | '/_authenticated/ai-suche/'
     | '/_authenticated/ausschreibungen/'
     | '/_authenticated/chats/'
     | '/_authenticated/help-center/'
@@ -508,6 +521,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedAusschreibungenIndexRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
+    '/_authenticated/ai-suche/': {
+      id: '/_authenticated/ai-suche/'
+      path: '/ai-suche'
+      fullPath: '/ai-suche'
+      preLoaderRoute: typeof AuthenticatedAiSucheIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/clerk/(auth)/sign-up': {
       id: '/clerk/(auth)/sign-up'
       path: '/sign-up'
@@ -579,6 +599,7 @@ const AuthenticatedSettingsRouteRouteWithChildren =
 interface AuthenticatedRouteRouteChildren {
   AuthenticatedSettingsRouteRoute: typeof AuthenticatedSettingsRouteRouteWithChildren
   AuthenticatedIndexRoute: typeof AuthenticatedIndexRoute
+  AuthenticatedAiSucheIndexRoute: typeof AuthenticatedAiSucheIndexRoute
   AuthenticatedAusschreibungenIndexRoute: typeof AuthenticatedAusschreibungenIndexRoute
   AuthenticatedChatsIndexRoute: typeof AuthenticatedChatsIndexRoute
   AuthenticatedHelpCenterIndexRoute: typeof AuthenticatedHelpCenterIndexRoute
@@ -588,6 +609,7 @@ interface AuthenticatedRouteRouteChildren {
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
   AuthenticatedSettingsRouteRoute: AuthenticatedSettingsRouteRouteWithChildren,
   AuthenticatedIndexRoute: AuthenticatedIndexRoute,
+  AuthenticatedAiSucheIndexRoute: AuthenticatedAiSucheIndexRoute,
   AuthenticatedAusschreibungenIndexRoute:
     AuthenticatedAusschreibungenIndexRoute,
   AuthenticatedChatsIndexRoute: AuthenticatedChatsIndexRoute,

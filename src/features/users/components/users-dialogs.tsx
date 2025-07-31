@@ -10,13 +10,13 @@ export function UsersDialogs() {
       <UsersActionDialog
         key='user-add'
         open={open === 'add'}
-        onOpenChange={() => setOpen('add')}
+        onOpenChange={() => setOpen(null)}
       />
 
       <UsersInviteDialog
         key='user-invite'
         open={open === 'invite'}
-        onOpenChange={() => setOpen('invite')}
+        onOpenChange={() => setOpen(null)}
       />
 
       {currentRow && (
@@ -25,7 +25,7 @@ export function UsersDialogs() {
             key={`user-edit-${currentRow.id}`}
             open={open === 'edit'}
             onOpenChange={() => {
-              setOpen('edit')
+              setOpen(null)
               setTimeout(() => {
                 setCurrentRow(null)
               }, 500)
@@ -37,7 +37,7 @@ export function UsersDialogs() {
             key={`user-delete-${currentRow.id}`}
             open={open === 'delete'}
             onOpenChange={() => {
-              setOpen('delete')
+              setOpen(null)
               setTimeout(() => {
                 setCurrentRow(null)
               }, 500)

@@ -10,6 +10,7 @@ import {
   IconLockAccess,
   IconNotification,
   IconPalette,
+  IconSearch,
   IconServerOff,
   IconSettings,
   IconTool,
@@ -38,6 +39,11 @@ export const sidebarData: SidebarData = {
           title: 'Ausschreibungen',
           url: '/ausschreibungen',
           icon: IconChecklist,
+        },
+        {
+          title: 'AI Suche',
+          url: '/ai-suche',
+          icon: IconSearch,
         },
         // {
         //   title: 'Chats',
