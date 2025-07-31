@@ -1,60 +1,84 @@
-import { Bar, BarChart, ResponsiveContainer, XAxis, YAxis } from 'recharts'
+import { Bar, ResponsiveContainer, XAxis, YAxis, Line, ComposedChart } from 'recharts'
 
-const data = [
+const ausschreibungenData = [
   {
     name: 'Jan',
-    total: Math.floor(Math.random() * 5000) + 1000,
+    bewerbungen: 12,
+    gewonnen: 3,
+    auftragsvolumen: 1250000,
   },
   {
     name: 'Feb',
-    total: Math.floor(Math.random() * 5000) + 1000,
+    bewerbungen: 18,
+    gewonnen: 5,
+    auftragsvolumen: 2100000,
   },
   {
     name: 'Mar',
-    total: Math.floor(Math.random() * 5000) + 1000,
+    bewerbungen: 15,
+    gewonnen: 4,
+    auftragsvolumen: 1850000,
   },
   {
     name: 'Apr',
-    total: Math.floor(Math.random() * 5000) + 1000,
+    bewerbungen: 22,
+    gewonnen: 7,
+    auftragsvolumen: 3200000,
   },
   {
     name: 'May',
-    total: Math.floor(Math.random() * 5000) + 1000,
+    bewerbungen: 19,
+    gewonnen: 6,
+    auftragsvolumen: 2750000,
   },
   {
     name: 'Jun',
-    total: Math.floor(Math.random() * 5000) + 1000,
+    bewerbungen: 25,
+    gewonnen: 8,
+    auftragsvolumen: 3800000,
   },
   {
     name: 'Jul',
-    total: Math.floor(Math.random() * 5000) + 1000,
+    bewerbungen: 21,
+    gewonnen: 6,
+    auftragsvolumen: 2950000,
   },
   {
     name: 'Aug',
-    total: Math.floor(Math.random() * 5000) + 1000,
+    bewerbungen: 17,
+    gewonnen: 5,
+    auftragsvolumen: 2400000,
   },
   {
     name: 'Sep',
-    total: Math.floor(Math.random() * 5000) + 1000,
+    bewerbungen: 23,
+    gewonnen: 7,
+    auftragsvolumen: 3350000,
   },
   {
     name: 'Oct',
-    total: Math.floor(Math.random() * 5000) + 1000,
+    bewerbungen: 20,
+    gewonnen: 6,
+    auftragsvolumen: 2850000,
   },
   {
     name: 'Nov',
-    total: Math.floor(Math.random() * 5000) + 1000,
+    bewerbungen: 16,
+    gewonnen: 4,
+    auftragsvolumen: 1950000,
   },
   {
     name: 'Dec',
-    total: Math.floor(Math.random() * 5000) + 1000,
+    bewerbungen: 14,
+    gewonnen: 3,
+    auftragsvolumen: 1650000,
   },
 ]
 
 export function Overview() {
   return (
     <ResponsiveContainer width='100%' height={350}>
-      <BarChart data={data}>
+      <ComposedChart data={ausschreibungenData}>
         <XAxis
           dataKey='name'
           stroke='#888888'
@@ -63,19 +87,48 @@ export function Overview() {
           axisLine={false}
         />
         <YAxis
+          yAxisId='left'
           stroke='#888888'
           fontSize={12}
           tickLine={false}
           axisLine={false}
-          tickFormatter={(value) => `$${value}`}
+          tickFormatter={(value) => `${value}`}
+        />
+        <YAxis
+          yAxisId='right'
+          orientation='right'
+          stroke='#888888'
+          fontSize={12}
+          tickLine={false}
+          axisLine={false}
+          tickFormatter={(value) => `${(value / 1000000).toFixed(1)}M €`}
         />
         <Bar
-          dataKey='total'
+          yAxisId='left'
+          dataKey='bewerbungen'
+          fill='currentColor'
+          radius={[4, 4, 0, 0]}
+          className='fill-muted opacity-60'
+          name='Bewerbungen'
+        />
+        <Bar
+          yAxisId='left'
+          dataKey='gewonnen'
           fill='currentColor'
           radius={[4, 4, 0, 0]}
           className='fill-primary'
+          name='Gewonnene Aufträge'
         />
-      </BarChart>
+        <Line
+          yAxisId='right'
+          type='monotone'
+          dataKey='auftragsvolumen'
+          stroke='hsl(var(--destructive))'
+          strokeWidth={2}
+          dot={{ fill: 'hsl(var(--destructive))', strokeWidth: 2, r: 4 }}
+          name='Auftragsvolumen'
+        />
+      </ComposedChart>
     </ResponsiveContainer>
   )
 }

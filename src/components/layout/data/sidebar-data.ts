@@ -1,21 +1,14 @@
 import {
-  IconBarrierBlock,
   IconBrowserCheck,
-  IconBug,
   IconChecklist,
-  IconError404,
   IconHelp,
   IconLayoutDashboard,
-  IconLock,
-  IconLockAccess,
   IconNotification,
   IconPalette,
   IconSearch,
-  IconServerOff,
   IconSettings,
   IconTool,
   IconUserCog,
-  IconUserOff,
 } from '@tabler/icons-react'
 import { ClerkLogo } from '@/assets/clerk-logo'
 import { type SidebarData } from '../types'
@@ -36,14 +29,19 @@ export const sidebarData: SidebarData = {
           icon: IconLayoutDashboard,
         },
         {
+          title: 'AI Suche',
+          url: '/ai-suche',
+          icon: IconSearch,
+        },
+        {
           title: 'Ausschreibungen',
           url: '/ausschreibungen',
           icon: IconChecklist,
         },
         {
-          title: 'AI Suche',
-          url: '/ai-suche',
-          icon: IconSearch,
+          title: 'Unternehmen',
+          url: '/unternehmen',
+          icon: IconSettings,
         },
         // {
         //   title: 'Chats',
@@ -62,68 +60,6 @@ export const sidebarData: SidebarData = {
             {
               title: 'Registrieren',
               url: '/clerk/sign-up',
-            },
-          ],
-        },
-      ],
-    },
-    {
-      title: 'Seiten',
-      items: [
-        {
-          title: 'Authentifizierung',
-          icon: IconLockAccess,
-          items: [
-            {
-              title: 'Anmelden',
-              url: '/sign-in',
-            },
-            {
-              title: 'Anmelden (2 Spalten)',
-              url: '/sign-in-2',
-            },
-            {
-              title: 'Registrieren',
-              url: '/sign-up',
-            },
-            {
-              title: 'Passwort vergessen',
-              url: '/forgot-password',
-            },
-            {
-              title: 'Einmalpasswort',
-              url: '/otp',
-            },
-          ],
-        },
-        {
-          title: 'Fehlerseiten',
-          icon: IconBug,
-          items: [
-            {
-              title: 'Nicht autorisiert',
-              url: '/401',
-              icon: IconLock,
-            },
-            {
-              title: 'Verboten',
-              url: '/403',
-              icon: IconUserOff,
-            },
-            {
-              title: 'Nicht gefunden',
-              url: '/404',
-              icon: IconError404,
-            },
-            {
-              title: 'Interner Serverfehler',
-              url: '/500',
-              icon: IconServerOff,
-            },
-            {
-              title: 'Wartungsfehler',
-              url: '/503',
-              icon: IconBarrierBlock,
             },
           ],
         },
