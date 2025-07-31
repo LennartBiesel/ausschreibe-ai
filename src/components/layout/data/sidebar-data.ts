@@ -37,8 +37,8 @@ export const sidebarData: SidebarData = {
           icon: IconLayoutDashboard,
         },
         {
-          title: 'Tasks',
-          url: '/tasks',
+          title: 'Ausschreibungen',
+          url: '/ausschreibungen',
           icon: IconChecklist,
         },
         {

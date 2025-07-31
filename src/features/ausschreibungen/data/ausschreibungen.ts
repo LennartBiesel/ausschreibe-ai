@@ -1,0 +1,72 @@
+export const ausschreibungen = [
+  {
+    id: 'ASB-8782',
+    title: 'Softwareentwicklung für E-Government Platform',
+    status: 'in progress',
+    label: 'software',
+    priority: 'medium',
+  },
+  {
+    id: 'ASB-7878',
+    title: 'Cloud-Migration für Verwaltungssystem',
+    status: 'backlog',
+    label: 'infrastructure',
+    priority: 'medium',
+  },
+  {
+    id: 'ASB-7839',
+    title: 'Cybersecurity Audit und Implementierung',
+    status: 'todo',
+    label: 'security',
+    priority: 'high',
+  },
+  {
+    id: 'ASB-5562',
+    title: 'Mobile App Entwicklung für Bürgerdienste',
+    status: 'backlog',
+    label: 'mobile',
+    priority: 'medium',
+  },
+  {
+    id: 'ASB-8686',
+    title: 'KI-basierte Dokumentenverarbeitung',
+    status: 'canceled',
+    label: 'ai',
+    priority: 'medium',
+  },
+  {
+    id: 'ASB-1280',
+    title: 'Barrierefreie Website-Überarbeitung',
+    status: 'done',
+    label: 'accessibility',
+    priority: 'high',
+  },
+  {
+    id: 'ASB-7262',
+    title: 'Datenbank-Modernisierung',
+    status: 'done',
+    label: 'database',
+    priority: 'high',
+  },
+  {
+    id: 'ASB-1138',
+    title: 'Automatisierung von Genehmigungsprozessen',
+    status: 'in progress',
+    label: 'automation',
+    priority: 'low',
+  },
+  {
+    id: 'ASB-7184',
+    title: 'Open Data Portal Entwicklung',
+    status: 'todo',
+    label: 'data',
+    priority: 'medium',
+  },
+  {
+    id: 'ASB-5326',
+    title: 'IT-Infrastruktur Monitoring System',
+    status: 'in progress',
+    label: 'monitoring',
+    priority: 'high',
+  }
+]
