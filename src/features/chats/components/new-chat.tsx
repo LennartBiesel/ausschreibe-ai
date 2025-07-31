@@ -75,11 +75,11 @@ export function NewChat({ users, onOpenChange, open }: Props) {
           </div>
           <Command className='rounded-lg border'>
             <CommandInput
-              placeholder='Search people...'
+              placeholder='Personen suchen...'
               className='text-foreground'
             />
             <CommandList>
-              <CommandEmpty>No people found.</CommandEmpty>
+              <CommandEmpty>Keine Personen gefunden.</CommandEmpty>
               <CommandGroup>
                 {users.map((user) => (
                   <CommandItem

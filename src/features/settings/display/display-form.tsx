@@ -17,15 +17,15 @@ import {
 const items = [
   {
     id: 'recents',
-    label: 'Recents',
+    label: 'Zuletzt verwendet',
   },
   {
     id: 'home',
-    label: 'Home',
+    label: 'Startseite',
   },
   {
     id: 'applications',
-    label: 'Applications',
+    label: 'Anwendungen',
   },
   {
     id: 'desktop',
@@ -37,13 +37,13 @@ const items = [
   },
   {
     id: 'documents',
-    label: 'Documents',
+    label: 'Dokumente',
   },
 ] as const
 
 const displayFormSchema = z.object({
   items: z.array(z.string()).refine((value) => value.some((item) => item), {
-    message: 'You have to select at least one item.',
+    message: 'Sie müssen mindestens ein Element auswählen.',
   }),
 })
 
@@ -72,9 +72,9 @@ export function DisplayForm() {
           render={() => (
             <FormItem>
               <div className='mb-4'>
-                <FormLabel className='text-base'>Sidebar</FormLabel>
+                <FormLabel className='text-base'>Seitenleiste</FormLabel>
                 <FormDescription>
-                  Select the items you want to display in the sidebar.
+                  Wählen Sie die Elemente aus, die Sie in der Seitenleiste anzeigen möchten.
                 </FormDescription>
               </div>
               {items.map((item) => (
@@ -114,7 +114,7 @@ export function DisplayForm() {
             </FormItem>
           )}
         />
-        <Button type='submit'>Update display</Button>
+        <Button type='submit'>Anzeige aktualisieren</Button>
       </form>
     </Form>
   )

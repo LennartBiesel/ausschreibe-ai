@@ -80,7 +80,7 @@ export default function Chats() {
             <div className='bg-background sticky top-0 z-10 -mx-4 px-4 pb-3 shadow-md sm:static sm:z-auto sm:mx-0 sm:p-0 sm:shadow-none'>
               <div className='flex items-center justify-between py-2'>
                 <div className='flex gap-2'>
-                  <h1 className='text-2xl font-bold'>Inbox</h1>
+                  <h1 className='text-2xl font-bold'>Posteingang</h1>
                   <IconMessages size={20} />
                 </div>
 
@@ -288,10 +288,10 @@ export default function Chats() {
                       </Button>
                     </div>
                     <label className='flex-1'>
-                      <span className='sr-only'>Chat Text Box</span>
+                      <span className='sr-only'>Chat-Texteingabe</span>
                       <input
                         type='text'
-                        placeholder='Type your messages...'
+                        placeholder='Geben Sie Ihre Nachricht ein...'
                         className='h-8 w-full bg-inherit focus-visible:outline-hidden'
                       />
                     </label>
@@ -304,7 +304,7 @@ export default function Chats() {
                     </Button>
                   </div>
                   <Button className='h-full sm:hidden'>
-                    <IconSend size={18} /> Send
+                    <IconSend size={18} /> Senden
                   </Button>
                 </form>
               </div>

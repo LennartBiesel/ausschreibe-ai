@@ -28,8 +28,8 @@ export function AusschreibungenDialogs() {
               title: currentRow.title,
             })
           }}
-          title={`Delete ausschreibung "${currentRow.title}"`}
-          desc='This will permanently delete this ausschreibung. This action cannot be undone.'
+          title={`Ausschreibung "${currentRow.title}" löschen`}
+          desc='Diese Ausschreibung wird dauerhaft gelöscht. Diese Aktion kann nicht rückgängig gemacht werden.'
         />
       )}
     </>

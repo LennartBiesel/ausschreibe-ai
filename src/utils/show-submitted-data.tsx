@@ -2,7 +2,7 @@ import { toast } from 'sonner'
 
 export function showSubmittedData(
   data: unknown,
-  title: string = 'You submitted the following values:'
+  title: string = 'Sie have die folgenden Werte übermittelt:'
 ) {
   toast.message(title, {
     description: (

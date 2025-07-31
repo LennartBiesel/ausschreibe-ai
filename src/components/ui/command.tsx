@@ -27,8 +27,8 @@ function Command({
 }
 
 function CommandDialog({
-  title = 'Command Palette',
-  description = 'Search for a command to run...',
+  title = 'Befehlspalette',
+  description = 'Suchen Sie nach einem Befehl zum Ausführen...',
   children,
   className,
   showCloseButton = true,

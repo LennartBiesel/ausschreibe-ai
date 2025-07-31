@@ -8,7 +8,6 @@ import {
   IconLayoutDashboard,
   IconLock,
   IconLockAccess,
-  IconMessages,
   IconNotification,
   IconPalette,
   IconServerOff,
@@ -16,7 +15,6 @@ import {
   IconTool,
   IconUserCog,
   IconUserOff,
-  IconUsers,
 } from '@tabler/icons-react'
 import { ClerkLogo } from '@/assets/clerk-logo'
 import { type SidebarData } from '../types'
@@ -29,7 +27,7 @@ export const sidebarData: SidebarData = {
   },
   navGroups: [
     {
-      title: 'General',
+      title: 'Allgemein',
       items: [
         {
           title: 'Dashboard',
@@ -41,92 +39,83 @@ export const sidebarData: SidebarData = {
           url: '/ausschreibungen',
           icon: IconChecklist,
         },
+        // {
+        //   title: 'Chats',
+        //   url: '/chats',
+        //   badge: '3',
+        //   icon: IconMessages,
+        // },
         {
-          title: 'Chats',
-          url: '/chats',
-          badge: '3',
-          icon: IconMessages,
-        },
-        {
-          title: 'Users',
-          url: '/users',
-          icon: IconUsers,
-        },
-        {
-          title: 'Secured by Clerk',
+          title: 'Gesichert durch Clerk',
           icon: ClerkLogo,
           items: [
             {
-              title: 'Sign In',
+              title: 'Anmelden',
               url: '/clerk/sign-in',
             },
             {
-              title: 'Sign Up',
+              title: 'Registrieren',
               url: '/clerk/sign-up',
-            },
-            {
-              title: 'User Management',
-              url: '/clerk/user-management',
             },
           ],
         },
       ],
     },
     {
-      title: 'Pages',
+      title: 'Seiten',
       items: [
         {
-          title: 'Auth',
+          title: 'Authentifizierung',
           icon: IconLockAccess,
           items: [
             {
-              title: 'Sign In',
+              title: 'Anmelden',
               url: '/sign-in',
             },
             {
-              title: 'Sign In (2 Col)',
+              title: 'Anmelden (2 Spalten)',
               url: '/sign-in-2',
             },
             {
-              title: 'Sign Up',
+              title: 'Registrieren',
               url: '/sign-up',
             },
             {
-              title: 'Forgot Password',
+              title: 'Passwort vergessen',
               url: '/forgot-password',
             },
             {
-              title: 'OTP',
+              title: 'Einmalpasswort',
               url: '/otp',
             },
           ],
         },
         {
-          title: 'Errors',
+          title: 'Fehlerseiten',
           icon: IconBug,
           items: [
             {
-              title: 'Unauthorized',
+              title: 'Nicht autorisiert',
               url: '/401',
               icon: IconLock,
             },
             {
-              title: 'Forbidden',
+              title: 'Verboten',
               url: '/403',
               icon: IconUserOff,
             },
             {
-              title: 'Not Found',
+              title: 'Nicht gefunden',
               url: '/404',
               icon: IconError404,
             },
             {
-              title: 'Internal Server Error',
+              title: 'Interner Serverfehler',
               url: '/500',
               icon: IconServerOff,
             },
             {
-              title: 'Maintenance Error',
+              title: 'Wartungsfehler',
               url: '/503',
               icon: IconBarrierBlock,
             },
@@ -135,41 +124,41 @@ export const sidebarData: SidebarData = {
       ],
     },
     {
-      title: 'Other',
+      title: 'Sonstiges',
       items: [
         {
-          title: 'Settings',
+          title: 'Einstellungen',
           icon: IconSettings,
           items: [
             {
-              title: 'Profile',
+              title: 'Profil',
               url: '/settings',
               icon: IconUserCog,
             },
             {
-              title: 'Account',
+              title: 'Konto',
               url: '/settings/account',
               icon: IconTool,
             },
             {
-              title: 'Appearance',
+              title: 'Erscheinungsbild',
               url: '/settings/appearance',
               icon: IconPalette,
             },
             {
-              title: 'Notifications',
+              title: 'Benachrichtigungen',
               url: '/settings/notifications',
               icon: IconNotification,
             },
             {
-              title: 'Display',
+              title: 'Anzeige',
               url: '/settings/display',
               icon: IconBrowserCheck,
             },
           ],
         },
         {
-          title: 'Help Center',
+          title: 'Hilfe-Center',
           url: '/help-center',
           icon: IconHelp,
         },

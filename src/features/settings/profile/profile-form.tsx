@@ -79,13 +79,13 @@ export default function ProfileForm() {
           name='username'
           render={({ field }) => (
             <FormItem>
-              <FormLabel>Username</FormLabel>
+              <FormLabel>Benutzername</FormLabel>
               <FormControl>
                 <Input placeholder='shadcn' {...field} />
               </FormControl>
               <FormDescription>
-                This is your public display name. It can be your real name or a
-                pseudonym. You can only change this once every 30 days.
+                Dies ist Ihr öffentlicher Anzeigename. Es kann Ihr echter Name oder ein
+                Pseudonym sein. Sie können dies nur einmal alle 30 Tage ändern.
               </FormDescription>
               <FormMessage />
             </FormItem>
@@ -96,11 +96,11 @@ export default function ProfileForm() {
           name='email'
           render={({ field }) => (
             <FormItem>
-              <FormLabel>Email</FormLabel>
+              <FormLabel>E-Mail</FormLabel>
               <Select onValueChange={field.onChange} defaultValue={field.value}>
                 <FormControl>
                   <SelectTrigger>
-                    <SelectValue placeholder='Select a verified email to display' />
+                    <SelectValue placeholder='Wählen Sie eine verifizierte E-Mail zum Anzeigen' />
                   </SelectTrigger>
                 </FormControl>
                 <SelectContent>
@@ -110,8 +110,8 @@ export default function ProfileForm() {
                 </SelectContent>
               </Select>
               <FormDescription>
-                You can manage verified email addresses in your{' '}
-                <Link to='/'>email settings</Link>.
+                Sie können verifizierte E-Mail-Adressen in Ihren{' '}
+                <Link to='/'>E-Mail-Einstellungen</Link> verwalten.
               </FormDescription>
               <FormMessage />
             </FormItem>
@@ -125,14 +125,14 @@ export default function ProfileForm() {
               <FormLabel>Bio</FormLabel>
               <FormControl>
                 <Textarea
-                  placeholder='Tell us a little bit about yourself'
+                  placeholder='Erzählen Sie uns ein wenig über sich'
                   className='resize-none'
                   {...field}
                 />
               </FormControl>
               <FormDescription>
-                You can <span>@mention</span> other users and organizations to
-                link to them.
+                Sie können andere Benutzer und Organisationen <span>@erwähnen</span>, um
+                sie zu verlinken.
               </FormDescription>
               <FormMessage />
             </FormItem>
@@ -150,7 +150,7 @@ export default function ProfileForm() {
                     URLs
                   </FormLabel>
                   <FormDescription className={cn(index !== 0 && 'sr-only')}>
-                    Add links to your website, blog, or social media profiles.
+                    Fügen Sie Links zu Ihrer Website, Blog oder Social Media Profilen hinzu.
                   </FormDescription>
                   <FormControl>
                     <Input {...field} />
@@ -167,10 +167,10 @@ export default function ProfileForm() {
             className='mt-2'
             onClick={() => append({ value: '' })}
           >
-            Add URL
+            URL hinzufügen
           </Button>
         </div>
-        <Button type='submit'>Update profile</Button>
+        <Button type='submit'>Profil aktualisieren</Button>
       </form>
     </Form>
   )
