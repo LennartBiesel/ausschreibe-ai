@@ -1,15 +1,11 @@
 import { useState } from 'react'
 import {
   IconBuilding,
-  IconMapPin,
-  IconPhone,
-  IconUser,
   IconFileText,
   IconShield,
   IconCertificate,
   IconTool,
   IconCalendar,
-  IconBuildingBank,
   IconId,
   IconCheck,
   IconAlertCircle,
@@ -98,21 +94,15 @@ const initialCompanyData = {
 
 export default function Unternehmen() {
   const [companyData, setCompanyData] = useState(initialCompanyData)
-  const [editMode, setEditMode] = useState<Record<string, boolean>>({})
+  const [editMode, setEditMode] = useState(false)
   const [unsavedChanges, setUnsavedChanges] = useState(false)
 
-  const toggleEditMode = (section: string) => {
-    setEditMode(prev => ({
-      ...prev,
-      [section]: !prev[section]
-    }))
+  const toggleEditMode = () => {
+    setEditMode(prev => !prev)
   }
 
-  const handleSave = (section: string) => {
-    setEditMode(prev => ({
-      ...prev,
-      [section]: false
-    }))
+  const handleSave = () => {
+    setEditMode(false)
     setUnsavedChanges(false)
     // Here you would save to backend
   }
@@ -158,40 +148,21 @@ export default function Unternehmen() {
         </div>
 
         <Tabs defaultValue="grunddaten" className="space-y-6">
-          <TabsList className="grid w-full grid-cols-6">
+          <TabsList className="grid w-full grid-cols-4">
             <TabsTrigger value="grunddaten" className="text-xs">Grunddaten</TabsTrigger>
-            <TabsTrigger value="kontakt" className="text-xs">Kontakt</TabsTrigger>
             <TabsTrigger value="profil" className="text-xs">Profil</TabsTrigger>
             <TabsTrigger value="zertifikate" className="text-xs">Zertifikate</TabsTrigger>
-            <TabsTrigger value="finanzen" className="text-xs">Finanzen</TabsTrigger>
             <TabsTrigger value="praequali" className="text-xs">Präqualifikation</TabsTrigger>
           </TabsList>
 
           {/* Grunddaten Tab */}
           <TabsContent value="grunddaten" className="space-y-6">
             <Card>
-              <CardHeader className="flex flex-row items-center justify-between">
+              <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   <IconFileText className="h-5 w-5" />
-                  Unternehmensgrundlagen
+                  Grunddaten
                 </CardTitle>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  onClick={() => editMode.grunddaten ? handleSave('grunddaten') : toggleEditMode('grunddaten')}
-                >
-                  {editMode.grunddaten ? (
-                    <>
-                      <IconDeviceFloppy className="h-4 w-4 mr-2" />
-                      Speichern
-                    </>
-                  ) : (
-                    <>
-                      <IconEdit className="h-4 w-4 mr-2" />
-                      Bearbeiten
-                    </>
-                  )}
-                </Button>
               </CardHeader>
               <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="space-y-2">
@@ -199,16 +170,13 @@ export default function Unternehmen() {
                   <Input
                     id="companyName"
                     value={companyData.companyName}
-                    disabled={!editMode.grunddaten}
-                    onChange={(e) => {
-                      setCompanyData(prev => ({ ...prev, companyName: e.target.value }))
-                      setUnsavedChanges(true)
-                    }}
+                    disabled={true}
+                    className="disabled:opacity-60"
                   />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="legalForm">Rechtsform</Label>
-                  <Select value={companyData.legalForm} disabled={!editMode.grunddaten}>
+                  <Select value={companyData.legalForm} disabled={!editMode}>
                     <SelectTrigger>
                       <SelectValue />
                     </SelectTrigger>
@@ -221,303 +189,163 @@ export default function Unternehmen() {
                     </SelectContent>
                   </Select>
                 </div>
+                
+                {/* Adresse Sektion */}
                 <div className="space-y-2">
-                  <Label htmlFor="registrationNumber">Handelsregisternummer</Label>
+                  <Label htmlFor="street">Straße und Hausnummer</Label>
                   <Input
-                    id="registrationNumber"
-                    value={companyData.registrationNumber}
-                    disabled={!editMode.grunddaten}
+                    id="street"
+                    value={companyData.address.street}
+                    disabled={!editMode}
                     onChange={(e) => {
-                      setCompanyData(prev => ({ ...prev, registrationNumber: e.target.value }))
+                      setCompanyData(prev => ({
+                        ...prev,
+                        address: { ...prev.address, street: e.target.value }
+                      }))
                       setUnsavedChanges(true)
                     }}
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label htmlFor="foundingDate">Gründungsdatum</Label>
+                  <Label htmlFor="city">Stadt</Label>
                   <Input
-                    id="foundingDate"
-                    type="date"
-                    value={companyData.foundingDate}
-                    disabled={!editMode.grunddaten}
+                    id="city"
+                    value={companyData.address.city}
+                    disabled={!editMode}
                     onChange={(e) => {
-                      setCompanyData(prev => ({ ...prev, foundingDate: e.target.value }))
+                      setCompanyData(prev => ({
+                        ...prev,
+                        address: { ...prev.address, city: e.target.value }
+                      }))
                       setUnsavedChanges(true)
                     }}
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label htmlFor="taxNumber">Steuernummer</Label>
+                  <Label htmlFor="postalCode">PLZ</Label>
                   <Input
-                    id="taxNumber"
-                    value={companyData.taxNumber}
-                    disabled={!editMode.grunddaten}
+                    id="postalCode"
+                    value={companyData.address.postalCode}
+                    disabled={!editMode}
                     onChange={(e) => {
-                      setCompanyData(prev => ({ ...prev, taxNumber: e.target.value }))
+                      setCompanyData(prev => ({
+                        ...prev,
+                        address: { ...prev.address, postalCode: e.target.value }
+                      }))
                       setUnsavedChanges(true)
                     }}
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label htmlFor="vatNumber">Umsatzsteuer-ID</Label>
+                  <Label htmlFor="country">Land</Label>
                   <Input
-                    id="vatNumber"
-                    value={companyData.vatNumber}
-                    disabled={!editMode.grunddaten}
+                    id="country"
+                    value={companyData.address.country}
+                    disabled={!editMode}
                     onChange={(e) => {
-                      setCompanyData(prev => ({ ...prev, vatNumber: e.target.value }))
+                      setCompanyData(prev => ({
+                        ...prev,
+                        address: { ...prev.address, country: e.target.value }
+                      }))
+                      setUnsavedChanges(true)
+                    }}
+                  />
+                </div>
+                
+                {/* Kontakt Sektion */}
+                <div className="space-y-2">
+                  <Label htmlFor="phone">Telefon</Label>
+                  <Input
+                    id="phone"
+                    value={companyData.contact.phone}
+                    disabled={!editMode}
+                    onChange={(e) => {
+                      setCompanyData(prev => ({
+                        ...prev,
+                        contact: { ...prev.contact, phone: e.target.value }
+                      }))
+                      setUnsavedChanges(true)
+                    }}
+                  />
+                </div>
+                <div className="space-y-2">
+                  <Label htmlFor="fax">Fax</Label>
+                  <Input
+                    id="fax"
+                    value={companyData.contact.fax}
+                    disabled={!editMode}
+                    onChange={(e) => {
+                      setCompanyData(prev => ({
+                        ...prev,
+                        contact: { ...prev.contact, fax: e.target.value }
+                      }))
+                      setUnsavedChanges(true)
+                    }}
+                  />
+                </div>
+                <div className="space-y-2">
+                  <Label htmlFor="email">E-Mail</Label>
+                  <Input
+                    id="email"
+                    type="email"
+                    value={companyData.contact.email}
+                    disabled={!editMode}
+                    onChange={(e) => {
+                      setCompanyData(prev => ({
+                        ...prev,
+                        contact: { ...prev.contact, email: e.target.value }
+                      }))
+                      setUnsavedChanges(true)
+                    }}
+                  />
+                </div>
+                <div className="space-y-2">
+                  <Label htmlFor="website">Website</Label>
+                  <Input
+                    id="website"
+                    value={companyData.contact.website}
+                    disabled={!editMode}
+                    onChange={(e) => {
+                      setCompanyData(prev => ({
+                        ...prev,
+                        contact: { ...prev.contact, website: e.target.value }
+                      }))
                       setUnsavedChanges(true)
                     }}
                   />
                 </div>
               </CardContent>
             </Card>
-          </TabsContent>
-
-          {/* Kontakt Tab */}
-          <TabsContent value="kontakt" className="space-y-6">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-              <Card>
-                <CardHeader className="flex flex-row items-center justify-between">
-                  <CardTitle className="flex items-center gap-2">
-                    <IconMapPin className="h-5 w-5" />
-                    Adresse
-                  </CardTitle>
-                  <Button
-                    variant="outline"
-                    size="sm"
-                    onClick={() => editMode.address ? handleSave('address') : toggleEditMode('address')}
-                  >
-                    {editMode.address ? <IconDeviceFloppy className="h-4 w-4" /> : <IconEdit className="h-4 w-4" />}
-                  </Button>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <div className="space-y-2">
-                    <Label htmlFor="street">Straße und Hausnummer</Label>
-                    <Input
-                      id="street"
-                      value={companyData.address.street}
-                      disabled={!editMode.address}
-                      onChange={(e) => {
-                        setCompanyData(prev => ({
-                          ...prev,
-                          address: { ...prev.address, street: e.target.value }
-                        }))
-                        setUnsavedChanges(true)
-                      }}
-                    />
-                  </div>
-                  <div className="grid grid-cols-2 gap-4">
-                    <div className="space-y-2">
-                      <Label htmlFor="postalCode">PLZ</Label>
-                      <Input
-                        id="postalCode"
-                        value={companyData.address.postalCode}
-                        disabled={!editMode.address}
-                        onChange={(e) => {
-                          setCompanyData(prev => ({
-                            ...prev,
-                            address: { ...prev.address, postalCode: e.target.value }
-                          }))
-                          setUnsavedChanges(true)
-                        }}
-                      />
-                    </div>
-                    <div className="space-y-2">
-                      <Label htmlFor="city">Stadt</Label>
-                      <Input
-                        id="city"
-                        value={companyData.address.city}
-                        disabled={!editMode.address}
-                        onChange={(e) => {
-                          setCompanyData(prev => ({
-                            ...prev,
-                            address: { ...prev.address, city: e.target.value }
-                          }))
-                          setUnsavedChanges(true)
-                        }}
-                      />
-                    </div>
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="country">Land</Label>
-                    <Input
-                      id="country"
-                      value={companyData.address.country}
-                      disabled={!editMode.address}
-                      onChange={(e) => {
-                        setCompanyData(prev => ({
-                          ...prev,
-                          address: { ...prev.address, country: e.target.value }
-                        }))
-                        setUnsavedChanges(true)
-                      }}
-                    />
-                  </div>
-                </CardContent>
-              </Card>
-
-              <Card>
-                <CardHeader className="flex flex-row items-center justify-between">
-                  <CardTitle className="flex items-center gap-2">
-                    <IconPhone className="h-5 w-5" />
-                    Kontaktdaten
-                  </CardTitle>
-                  <Button
-                    variant="outline"
-                    size="sm"
-                    onClick={() => editMode.contact ? handleSave('contact') : toggleEditMode('contact')}
-                  >
-                    {editMode.contact ? <IconDeviceFloppy className="h-4 w-4" /> : <IconEdit className="h-4 w-4" />}
-                  </Button>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <div className="space-y-2">
-                    <Label htmlFor="phone">Telefon</Label>
-                    <Input
-                      id="phone"
-                      value={companyData.contact.phone}
-                      disabled={!editMode.contact}
-                      onChange={(e) => {
-                        setCompanyData(prev => ({
-                          ...prev,
-                          contact: { ...prev.contact, phone: e.target.value }
-                        }))
-                        setUnsavedChanges(true)
-                      }}
-                    />
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="fax">Fax</Label>
-                    <Input
-                      id="fax"
-                      value={companyData.contact.fax}
-                      disabled={!editMode.contact}
-                      onChange={(e) => {
-                        setCompanyData(prev => ({
-                          ...prev,
-                          contact: { ...prev.contact, fax: e.target.value }
-                        }))
-                        setUnsavedChanges(true)
-                      }}
-                    />
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="email">E-Mail</Label>
-                    <Input
-                      id="email"
-                      type="email"
-                      value={companyData.contact.email}
-                      disabled={!editMode.contact}
-                      onChange={(e) => {
-                        setCompanyData(prev => ({
-                          ...prev,
-                          contact: { ...prev.contact, email: e.target.value }
-                        }))
-                        setUnsavedChanges(true)
-                      }}
-                    />
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="website">Website</Label>
-                    <Input
-                      id="website"
-                      value={companyData.contact.website}
-                      disabled={!editMode.contact}
-                      onChange={(e) => {
-                        setCompanyData(prev => ({
-                          ...prev,
-                          contact: { ...prev.contact, website: e.target.value }
-                        }))
-                        setUnsavedChanges(true)
-                      }}
-                    />
-                  </div>
-                </CardContent>
-              </Card>
+            
+            {/* Save Button am Ende der Grunddaten */}
+            <div className="flex justify-end">
+              <Button
+                onClick={editMode ? handleSave : toggleEditMode}
+                className="min-w-32"
+              >
+                {editMode ? (
+                  <>
+                    <IconDeviceFloppy className="h-4 w-4 mr-2" />
+                    Speichern
+                  </>
+                ) : (
+                  <>
+                    <IconEdit className="h-4 w-4 mr-2" />
+                    Bearbeiten
+                  </>
+                )}
+              </Button>
             </div>
-
-            {/* Management Section */}
-            <Card>
-              <CardHeader className="flex flex-row items-center justify-between">
-                <CardTitle className="flex items-center gap-2">
-                  <IconUser className="h-5 w-5" />
-                  Geschäftsführung & Vertretung
-                </CardTitle>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  onClick={() => editMode.management ? handleSave('management') : toggleEditMode('management')}
-                >
-                  {editMode.management ? <IconDeviceFloppy className="h-4 w-4" /> : <IconEdit className="h-4 w-4" />}
-                </Button>
-              </CardHeader>
-              <CardContent>
-                <div className="space-y-4">
-                  {companyData.management.map((manager, index) => (
-                    <div key={index} className="grid grid-cols-1 md:grid-cols-3 gap-4 p-4 border rounded-lg">
-                      <div className="space-y-2">
-                        <Label>Name</Label>
-                        <Input
-                          value={manager.name}
-                          disabled={!editMode.management}
-                          onChange={(e) => {
-                            const newManagement = [...companyData.management]
-                            newManagement[index].name = e.target.value
-                            setCompanyData(prev => ({ ...prev, management: newManagement }))
-                            setUnsavedChanges(true)
-                          }}
-                        />
-                      </div>
-                      <div className="space-y-2">
-                        <Label>Position</Label>
-                        <Input
-                          value={manager.position}
-                          disabled={!editMode.management}
-                          onChange={(e) => {
-                            const newManagement = [...companyData.management]
-                            newManagement[index].position = e.target.value
-                            setCompanyData(prev => ({ ...prev, management: newManagement }))
-                            setUnsavedChanges(true)
-                          }}
-                        />
-                      </div>
-                      <div className="space-y-2">
-                        <Label>E-Mail</Label>
-                        <Input
-                          type="email"
-                          value={manager.email}
-                          disabled={!editMode.management}
-                          onChange={(e) => {
-                            const newManagement = [...companyData.management]
-                            newManagement[index].email = e.target.value
-                            setCompanyData(prev => ({ ...prev, management: newManagement }))
-                            setUnsavedChanges(true)
-                          }}
-                        />
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
           </TabsContent>
 
           {/* Profil Tab */}
           <TabsContent value="profil" className="space-y-6">
             <Card>
-              <CardHeader className="flex flex-row items-center justify-between">
+              <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   <IconBuilding className="h-5 w-5" />
                   Unternehmensprofil
                 </CardTitle>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  onClick={() => editMode.profile ? handleSave('profile') : toggleEditMode('profile')}
-                >
-                  {editMode.profile ? <IconDeviceFloppy className="h-4 w-4" /> : <IconEdit className="h-4 w-4" />}
-                </Button>
               </CardHeader>
               <CardContent className="space-y-6">
                 <div className="space-y-2">
@@ -525,7 +353,7 @@ export default function Unternehmen() {
                   <Textarea
                     id="description"
                     value={companyData.profile.description}
-                    disabled={!editMode.profile}
+                    disabled={!editMode}
                     rows={4}
                     onChange={(e) => {
                       setCompanyData(prev => ({
@@ -540,7 +368,7 @@ export default function Unternehmen() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <Label htmlFor="employeeCount">Mitarbeiteranzahl</Label>
-                    <Select value={companyData.profile.employeeCount} disabled={!editMode.profile}>
+                    <Select value={companyData.profile.employeeCount} disabled={!editMode}>
                       <SelectTrigger>
                         <SelectValue />
                       </SelectTrigger>
@@ -553,21 +381,6 @@ export default function Unternehmen() {
                       </SelectContent>
                     </Select>
                   </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="annualRevenue">Jahresumsatz</Label>
-                    <Select value={companyData.profile.annualRevenue} disabled={!editMode.profile}>
-                      <SelectTrigger>
-                        <SelectValue />
-                      </SelectTrigger>
-                      <SelectContent>
-                        <SelectItem value="&lt; 1 Mio. €">&lt; 1 Mio. €</SelectItem>
-                        <SelectItem value="1-5 Mio. €">1-5 Mio. €</SelectItem>
-                        <SelectItem value="5-10 Mio. €">5-10 Mio. €</SelectItem>
-                        <SelectItem value="10-50 Mio. €">10-50 Mio. €</SelectItem>
-                        <SelectItem value="50+ Mio. €">50+ Mio. €</SelectItem>
-                      </SelectContent>
-                    </Select>
-                  </div>
                 </div>
 
                 <div className="space-y-4">
@@ -576,7 +389,7 @@ export default function Unternehmen() {
                     {companyData.profile.mainServices.map((service, index) => (
                       <Badge key={index} variant="secondary" className="px-3 py-1">
                         {service}
-                        {editMode.profile && (
+                        {editMode && (
                           <Button
                             variant="ghost"
                             size="sm"
@@ -604,7 +417,7 @@ export default function Unternehmen() {
                     {companyData.profile.specializations.map((spec, index) => (
                       <Badge key={index} variant="outline" className="px-3 py-1">
                         {spec}
-                        {editMode.profile && (
+                        {editMode && (
                           <Button
                             variant="ghost"
                             size="sm"
@@ -627,20 +440,36 @@ export default function Unternehmen() {
                 </div>
               </CardContent>
             </Card>
+            
+            {/* Save Button am Ende des Profils */}
+            <div className="flex justify-end">
+              <Button
+                onClick={editMode ? handleSave : toggleEditMode}
+                className="min-w-32"
+              >
+                {editMode ? (
+                  <>
+                    <IconDeviceFloppy className="h-4 w-4 mr-2" />
+                    Speichern
+                  </>
+                ) : (
+                  <>
+                    <IconEdit className="h-4 w-4 mr-2" />
+                    Bearbeiten
+                  </>
+                )}
+              </Button>
+            </div>
           </TabsContent>
 
           {/* Zertifikate Tab */}
           <TabsContent value="zertifikate" className="space-y-6">
             <Card>
-              <CardHeader className="flex flex-row items-center justify-between">
+              <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   <IconCertificate className="h-5 w-5" />
                   Zertifizierungen & Qualifikationen
                 </CardTitle>
-                <Button variant="outline" size="sm">
-                  <IconTool className="h-4 w-4 mr-2" />
-                  Neues Zertifikat
-                </Button>
               </CardHeader>
               <CardContent>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -672,106 +501,14 @@ export default function Unternehmen() {
                 </div>
               </CardContent>
             </Card>
-          </TabsContent>
-
-          {/* Finanzen Tab */}
-          <TabsContent value="finanzen" className="space-y-6">
-            <Card>
-              <CardHeader className="flex flex-row items-center justify-between">
-                <CardTitle className="flex items-center gap-2">
-                  <IconBuildingBank className="h-5 w-5" />
-                  Finanzinformationen
-                </CardTitle>
-                <Button
-                  variant="outline"
-                  size="sm"
-                  onClick={() => editMode.financial ? handleSave('financial') : toggleEditMode('financial')}
-                >
-                  {editMode.financial ? <IconDeviceFloppy className="h-4 w-4" /> : <IconEdit className="h-4 w-4" />}
-                </Button>
-              </CardHeader>
-              <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="space-y-4">
-                  <div className="space-y-2">
-                    <Label htmlFor="bankName">Bankname</Label>
-                    <Input
-                      id="bankName"
-                      value={companyData.financial.bankName}
-                      disabled={!editMode.financial}
-                      onChange={(e) => {
-                        setCompanyData(prev => ({
-                          ...prev,
-                          financial: { ...prev.financial, bankName: e.target.value }
-                        }))
-                        setUnsavedChanges(true)
-                      }}
-                    />
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="iban">IBAN</Label>
-                    <Input
-                      id="iban"
-                      value={companyData.financial.iban}
-                      disabled={!editMode.financial}
-                      onChange={(e) => {
-                        setCompanyData(prev => ({
-                          ...prev,
-                          financial: { ...prev.financial, iban: e.target.value }
-                        }))
-                        setUnsavedChanges(true)
-                      }}
-                    />
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="bic">BIC</Label>
-                    <Input
-                      id="bic"
-                      value={companyData.financial.bic}
-                      disabled={!editMode.financial}
-                      onChange={(e) => {
-                        setCompanyData(prev => ({
-                          ...prev,
-                          financial: { ...prev.financial, bic: e.target.value }
-                        }))
-                        setUnsavedChanges(true)
-                      }}
-                    />
-                  </div>
-                </div>
-                <div className="space-y-4">
-                  <div className="space-y-2">
-                    <Label htmlFor="creditRating">Bonitätsbewertung</Label>
-                    <Input
-                      id="creditRating"
-                      value={companyData.financial.creditRating}
-                      disabled={!editMode.financial}
-                      onChange={(e) => {
-                        setCompanyData(prev => ({
-                          ...prev,
-                          financial: { ...prev.financial, creditRating: e.target.value }
-                        }))
-                        setUnsavedChanges(true)
-                      }}
-                    />
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="bondingCapacity">Bürgschaftskapazität</Label>
-                    <Input
-                      id="bondingCapacity"
-                      value={companyData.financial.bondingCapacity}
-                      disabled={!editMode.financial}
-                      onChange={(e) => {
-                        setCompanyData(prev => ({
-                          ...prev,
-                          financial: { ...prev.financial, bondingCapacity: e.target.value }
-                        }))
-                        setUnsavedChanges(true)
-                      }}
-                    />
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
+            
+            {/* Save Button am Ende der Zertifikate */}
+            <div className="flex justify-end">
+              <Button variant="outline" size="sm">
+                <IconTool className="h-4 w-4 mr-2" />
+                Neues Zertifikat
+              </Button>
+            </div>
           </TabsContent>
 
           {/* Präqualifikation Tab */}
