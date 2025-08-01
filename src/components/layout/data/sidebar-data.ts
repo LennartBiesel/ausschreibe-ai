@@ -49,20 +49,7 @@ export const sidebarData: SidebarData = {
         //   badge: '3',
         //   icon: IconMessages,
         // },
-        {
-          title: 'Gesichert durch Clerk',
-          icon: ClerkLogo,
-          items: [
-            {
-              title: 'Anmelden',
-              url: '/clerk/sign-in',
-            },
-            {
-              title: 'Registrieren',
-              url: '/clerk/sign-up',
-            },
-          ],
-        },
+
       ],
     },
     {
